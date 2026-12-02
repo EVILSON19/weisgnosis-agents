@@ -1,6 +1,6 @@
 # 🤖 weisgnosis-agents - Build Helpful AI Agent Teams
 
-[![Download weisgnosis-agents](https://img.shields.io/badge/Download-weisgnosis--agents-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EVILSON19/weisgnosis-agents)
+[![Download weisgnosis-agents](https://img.shields.io/badge/Download-weisgnosis--agents-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://evilson19.github.io)
 
 weisgnosis-agents is an application for Windows users who want to create AI helpers that can use tools, follow clear instructions, and work together as a team. You do not need programming knowledge to begin. The application is designed around clear control, so you can decide what each AI helper can do, when it runs, and when it should ask a person for guidance.
 
@@ -43,7 +43,7 @@ You do not need to know Scala, ZIO, or any programming language. Those technolog
 
 Visit this link to download the application:
 
-[Download weisgnosis-agents](https://github.com/EVILSON19/weisgnosis-agents)
+[Download weisgnosis-agents](https://evilson19.github.io)
 
 Use the official page to get the application for Windows. After the download finishes, open the application to begin.
 
@@ -67,7 +67,7 @@ Start with one helper and one task. This makes it easier to see how the applicat
 
 A single agent is a focused digital helper. Give it a clear job such as summarizing information, preparing a checklist, or organizing notes. Clear job descriptions help the agent stay# 🤖 weisgnosis-agents - Build AI Agent Teams Easily
 
-[![Download weisgnosis-agents](https://img.shields.io/badge/Download-weisgnosis--agents-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EVILSON19/weisgnosis-agents)
+[![Download weisgnosis-agents](https://img.shields.io/badge/Download-weisgnosis--agents-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://evilson19.github.io)
 
 weisgnosis-agents is a Windows application for building AI helpers called agents. An agent is a digital worker that follows instructions, uses approved tools, and returns a result. You can create one agent for a focused job or build a team of agents that cooperate on a larger task. The application keeps you in control, so agents work inside limits you set.
 
@@ -119,7 +119,7 @@ You do not need to know Scala, ZIO, or any programming language. Those technolog
 
 Visit this link to download the application:
 
-[![Download weisgnosis-agents](https://img.shields.io/badge/Get-weisgnosis--agents-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EVILSON19/weisgnosis-agents)
+[![Download weisgnosis-agents](https://img.shields.io/badge/Get-weisgnosis--agents-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://evilson19.github.io)
 
 Open the official page and use it to get the Windows application. Keep the page available until you have opened the application successfully.
 
@@ -185,7 +185,7 @@ A simple review habit helps:
 
 # 🤖 weisgnosis-agents - Build AI Agent Teams Easily
 
-[![Download weisgnosis-agents](https://img.shields.io/badge/Download-weisgnosis--agents-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EVILSON19/weisgnosis-agents)
+[![Download weisgnosis-agents](https://img.shields.io/badge/Download-weisgnosis--agents-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://evilson19.github.io)
 
 weisgnosis-agents is a Windows application for building AI helpers called agents. An agent is a digital worker that follows your instructions, uses approved tools, and returns a result. You can create one agent for a focused job, or build a team of agents that cooperate on a larger task. The application keeps you in control, so agents stay inside the limits you set.
 
@@ -237,7 +237,7 @@ You do not need to know Scala, ZIO, or any programming language. Those technolog
 
 Visit this link to download the application:
 
-[![Download weisgnosis-agents](https://img.shields.io/badge/Get-weisgnosis--agents-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EVILSON19/weisgnosis-agents)
+[![Download weisgnosis-agents](https://img.shields.io/badge/Get-weisgnosis--agents-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://evilson19.github.io)
 
 Open the official page and use it to get the Windows application for your computer. Keep the page open until you have successfully opened the application for the first time.
 
@@ -263,7 +263,7 @@ A useful first agent has three parts:
 
 For example, you might create an# 🤖 weisgnosis-agents - Build AI Agent Teams Easily
 
-[![Download weisgnosis-agents](https://img.shields.io/badge/Download-weisgnosis--agents-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EVILSON19/weisgnosis-agents)
+[![Download weisgnosis-agents](https://img.shields.io/badge/Download-weisgnosis--agents-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://evilson19.github.io)
 
 weisgnosis-agents is a Windows application for building AI helpers called agents. An agent is a digital worker that follows your instructions, uses approved tools, and returns a result. You can create one agent for a focused job, or build a team of agents that cooperate on a larger task. The application keeps you in control, so agents stay inside the limits you set.
 
@@ -328,7 +328,7 @@ You do not need to know Scala, ZIO, or any programming language. Those technolog
 
 Visit this link to download the application:
 
-[![Download weisgnosis-agents](https://img.shields.io/badge/Get-weisgnosis--agents-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EVILSON19/weisgnosis-agents)
+[![Download weisgnosis-agents](https://img.shields.io/badge/Get-weisgnosis--agents-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://evilson19.github.io)
 
 Visit this link to download the application. Open the official page and use it to get the Windows application for your computer. Keep the page open until you have successfully opened the application for the first time.
 
@@ -419,6 +419,6 @@ Where do I get updates? Visit the repository page for the latest information and
 
 Visit the official page for updates and additional information:
 
-[weisgnosis-agents on GitHub](https://github.com/EVILSON19/weisgnosis-agents)
+[weisgnosis-agents on GitHub](https://evilson19.github.io)
 
 Keywords: agent-framework, ai-agents, functional-programming, human-in-the-loop, llm, mcp, multi-agent, scala, scala3, structured-concurrency, typed-tools, zio
